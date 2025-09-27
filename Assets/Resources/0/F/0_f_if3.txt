@@ -1,0 +1,14 @@
+int main() {
+    int a, b;
+    cin >> a >> b;
+    bool flag_a = (a <= b), flag_b = (a >= b);
+    if(flag_a || flag_b){
+        cout << "a=b" << endl;
+    }
+    else if(flag_a){
+        cout << "a<b" << endl;
+    }
+    else{
+        cout << "a>b" << endl;
+    }
+}
